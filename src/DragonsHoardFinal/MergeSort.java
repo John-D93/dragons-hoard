@@ -1,3 +1,5 @@
+package DragonsHoardFinal;
+
 import java.util.Comparator;
 
 /** Cody Shaw's split-and-merge design, integrated with the shared ordering rule. */

@@ -1,3 +1,5 @@
+package DragonsHoardFinal;
+
 // Team implementation: Chelsea Greenway. Comparison rule shared for testing.
 import java.util.Comparator;
 

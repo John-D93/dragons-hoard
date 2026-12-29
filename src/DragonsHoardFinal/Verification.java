@@ -1,3 +1,5 @@
+package DragonsHoardFinal;
+
 import java.util.Arrays;
 import java.util.Comparator;
 import java.util.HashSet;
@@ -74,3 +76,4 @@ final class Verification {
         fixture("seed-42 tie: [633, 3] at value 7503", new Treasure[] {b, a}, 3, 633);
     }
 }
+

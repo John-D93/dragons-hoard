@@ -1,3 +1,5 @@
+package DragonsHoardFinal;
+
 // Team implementation: John DeFazio. Comparison rule shared for testing.
 import java.util.Comparator;
 

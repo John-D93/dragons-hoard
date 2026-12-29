@@ -1,3 +1,5 @@
+package DragonsHoardFinal;
+
 import java.util.Comparator;
 
 /** A negative result means that left belongs earlier in the hoard. */
@@ -20,3 +22,4 @@ final class TreasureOrder {
         }
     }
 }
+
